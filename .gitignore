@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pkl
+
+# Virtual environments
+venv/
+.env/
+.env.* 
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (optional, if large or sensitive)
+data/*.csv
+
+# Models (optional; see note below)
+models/
